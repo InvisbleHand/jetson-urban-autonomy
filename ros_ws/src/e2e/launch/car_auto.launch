@@ -1,0 +1,6 @@
+<launch>
+
+	<node pkg="e2e" type="car_auto.py" name="car_auto" output="screen">
+	</node>
+
+</launch>

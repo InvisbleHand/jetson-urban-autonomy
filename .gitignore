@@ -1,0 +1,46 @@
+# Compiled binaries & CUDA/C++ build artifacts
+*.o
+*.so
+*.a
+*.out
+*.exe
+build/
+devel/
+install/
+
+# Model weights, TensorRT engines, & ONNX binaries (generate locally via pipeline)
+*.engine
+*.trt
+*.wts
+*.pt
+*.pth
+*.onnx
+*.bin
+*.cache
+
+# Large media, datasets, audio dumps & archives
+yolosign.txt
+internal_memory.txt
+*.pcm
+*.wav
+*.mp4
+*.avi
+*.tar
+*.tar.gz
+*.zip
+*.pdf
+datasets/
+datasets_aug/
+collected_data*/
+runs/
+
+# Python & IDE
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

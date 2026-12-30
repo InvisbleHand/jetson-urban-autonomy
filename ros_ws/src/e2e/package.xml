@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>e2e</name>
+  <version>0.0.1</version>
+  <description>Custom message package</description>
+  <maintainer email="2735976307@qq.com">PT</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <build_depend>message_generation</build_depend>
+  <exec_depend>message_runtime</exec_depend>
+  
+  <depend>rospy</depend>
+  <depend>std_msgs</depend>
+
+  <export>
+    <rosdoc_config/>
+  </export>
+</package>
