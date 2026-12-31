@@ -7,7 +7,7 @@
 
 面向城市道路复合场景的 **NVIDIA Jetson 边缘端自动驾驶系统**。基于 **ROS Melodic** 构建「双摄感知 — 优先级可抢占规控状态机 — 异步底盘执行 — 语音反馈」完整闭环，融合 **DeepStream-YOLOv5 目标检测（C++ 自定义后处理插件）** 与 **TensorRT FP16 端到端视觉巡线（AutoDriveNet）**，支持红绿灯启停抢占、行人避让挂起恢复、限速/解除限速三段式控制、人行横道礼让与弯道自适应减速。
 
-> 本仓库是从实车演示项目 [urban-traffic](https://github.com/InvisbleHand/urban-traffic) 提炼重构的**纯源码工程展示版**：已剥离 `50+ MB` 编译产物（`*.o`/`*.so`/`*.engine`/`*.wts`）、音频/压缩包与厂商冗余 SDK，并通过规范的 **Git Flow（Feature / Fix 分支 + Pull Request）** 完整呈现核心模块架构与实车调参排障演进过程。
+
 
 ---
 
